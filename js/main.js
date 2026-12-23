@@ -300,8 +300,6 @@ function renderFavorites() {
     for (var i = 0; i < allContact.length; i++) {
 
         if (allContact[i].isFavorite) {
-            var cuntFavorite;
-            cuntFavorite = i;
             console.log(cuntFavorite)
             var parts = allContact[i].name.trim().split(/\s+/);
             var initials = parts[0][0].toUpperCase() + (parts[1] ? parts[1][0].toUpperCase() : '');
