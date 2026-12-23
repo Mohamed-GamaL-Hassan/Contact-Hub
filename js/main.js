@@ -300,7 +300,7 @@ function renderFavorites() {
     for (var i = 0; i < allContact.length; i++) {
 
         if (allContact[i].isFavorite) {
-            console.log(cuntFavorite)
+
             var parts = allContact[i].name.trim().split(/\s+/);
             var initials = parts[0][0].toUpperCase() + (parts[1] ? parts[1][0].toUpperCase() : '');
             cartona += `
@@ -411,6 +411,7 @@ function deleteContact(index) {
     localStorage.setItem('allContact', JSON.stringify(allContact))
     displayContact();
     renderFavorites();
+    renderEmergency();
 }
 
 // Success
